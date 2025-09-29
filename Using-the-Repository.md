@@ -12,7 +12,7 @@ This is the primary **functional** version of our code. Nothing should ever ente
 This is the primary 'working branch' that we will be making additions to. We will likely splinter off smaller branches from here to develop individual features, and merge them back in as they are completed. Ideally, Development is mostly used to combine our work, and therefore should also be *relatively* stable, but we expect some amount of issues during integration here. This branch will mostly serve to give us an environment to iron out issues with our features before they are dedicated to our Main branch.
 
 ## How to work.
-Of course, how we each do our work individually is mostly up to us, but we should agree on some basic systems to help ease the integration of our work. Some basic things I think are easy, but important, to implement are individual working branches, etc... (WIP)
+Of course, how we each do our work individually is mostly up to us, but we should agree on some basic systems to help ease the integration of our work. Some basic things I think are easy, but important, to implement are separate working branches, etc... (WIP)
 
 ### Separate working branches
 This one is easy. Basically, when we start a new user story we should also create a new branch from Development, likely named after who's working on the branch and what feature they're working on (for example, 'Michael - GUI Foundation'). This will help us gradually add each feature to Development, integrate them, then merge them into main.
