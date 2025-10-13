@@ -3,11 +3,11 @@ This application provides an interactive interface for performing advanced matri
 # Features
 • Operations
 •	Compute Diagonalization:
-•	Calculates eigenvalues and eigenvectors, displays the diagonalized matrix and transformation matrix.
+	Calculates eigenvalues and eigenvectors, displays the diagonalized matrix and transformation matrix.
 •	Check Orthogonality:
-•	Verifies if the matrix is orthogonal and shows the product of the matrix and its transpose.
+	Verifies if the matrix is orthogonal and shows the product of the matrix and its transpose.
 •	Compute SVD:
-•	Performs Singular Value Decomposition and displays matrices U, S, and Vᵀ.
+	Performs Singular Value Decomposition and displays matrices U, S, and Vᵀ.
 # Result Tabs
 •	Diagonalization Result: Shows diagonalized matrix and transformation matrix.
 •	Orthogonality Check: Displays orthogonality status and matrix × transpose.
