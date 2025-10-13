@@ -31,5 +31,4 @@ Can only display Yes or No text underneath the button. Yes tells us the graph ca
 Can only display Yes or No text underneath the button. Tells us if there exists a hamiltonian cycle (a cycle that contains all of the vertices of the graph)
 
 ### Eulerian
-### Hamiltonian
 Can only display Yes or No text underneath the button. Tells us if there exists an eulerian circuit (a circuit that contains all of the edges of the graph)
