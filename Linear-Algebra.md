@@ -1,1 +1,2 @@
-test
+# Matrix Operations – Overview and Graphical User Interface!
+This application provides an interactive interface for performing advanced matrix operations such as Diagonalization, Orthogonality Check, and Singular Value Decomposition (SVD). It is built using Qt Designer and integrated with Python (PyQt5) and NumPy for computational tasks.
