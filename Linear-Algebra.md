@@ -2,11 +2,11 @@
 This application provides an interactive interface for performing advanced matrix operations such as Diagonalization, Orthogonality Check, and Singular Value Decomposition (SVD). It is built using Qt Designer and integrated with Python (PyQt5) and NumPy for computational tasks.
 # Features
 • Operations
-•	Compute Diagonalization
+•	Compute Diagonalization:
 •	Calculates eigenvalues and eigenvectors, displays the diagonalized matrix and transformation matrix.
-•	Check Orthogonality
+•	Check Orthogonality:
 •	Verifies if the matrix is orthogonal and shows the product of the matrix and its transpose.
-•	Compute SVD
+•	Compute SVD:
 •	Performs Singular Value Decomposition and displays matrices U, S, and Vᵀ.
 # Result Tabs
 •	Diagonalization Result: Shows diagonalized matrix and transformation matrix.
