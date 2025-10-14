@@ -1,9 +1,9 @@
 # My Project Wiki
 
 * [Home](Home)
-* [Getting Started](Getting-Started)
-* [Configuration](Configuration)
-* [Examples](Examples)
-    * [Example 1](Example-1)
-    * [Example 2](Example-2)
-* [Troubleshooting](Troubleshooting)
+* [Using the Repository](Using the Repository)
+* [GUI Homepage](GUI Homepage)
+* [Graph Theory Calculator Page](Graph Theory Calculator Page)
+* [Linear Algebra](Linear Algebra)
+* [Glossary](Glossary)
+
