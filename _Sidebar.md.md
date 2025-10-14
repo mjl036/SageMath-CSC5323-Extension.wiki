@@ -1,6 +1,6 @@
 # My Project Wiki
 
-* [Introduction](Introduction)
+* [Home](Home)
 * [Getting Started](Getting-Started)
 * [Configuration](Configuration)
 * [Examples](Examples)
