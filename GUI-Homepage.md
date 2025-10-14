@@ -1,3 +1,3 @@
 # GUI Homepage
 ## A Mutual Center
-The baseline GUI page is the framework for navigating to all other relevant pages. There is no landing page (currently), so the Graph Theory page is currently what is opened first. The purpose of this page is to allow a modular approach to our page creation, allowing each page and their learning counterparts to be made separately and then put together in a easy to use page.
+The baseline GUI page is the framework for navigating to all other relevant pages. There is no landing page (currently), so the Graph Theory page is what you see first at the moment. The purpose of this page is to allow a modular approach to our page creation, allowing each page and their learning counterparts to be made separately and then put together in a easy to use page.
