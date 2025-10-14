@@ -1,4 +1,4 @@
-# My Project Wiki
+# SageMath-CSC5323-Extension wiki
 
 * [Home](Home)
 * [Using the Repository](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Using-the-Repository)
