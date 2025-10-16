@@ -4,6 +4,8 @@
 * [Using the Repository](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Using-the-Repository)
 ## The GUI
 * [GUI Homepage](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/GUI-Homepage)
-* [Graph Theory Calculator Page](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Graph-Theory-Calculator-Page)
+### Graph Theory
+* [Graph Theory Calculator Developer Page](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Graph-Theory-Calculator-Page%E2%80%90-Developer-Information)
+* [Graph Theory Calculator User Page]()
 * [Linear Algebra](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Linear-Algebra)
 * [Glossary](Glossary)
