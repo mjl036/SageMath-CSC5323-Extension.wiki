@@ -1,4 +1,4 @@
-# Purpose
+# User Information
 The purpose of this page is to provide information on how to operate the graph theory calculator page on the GUI.
 
 ## Creating a Graph
