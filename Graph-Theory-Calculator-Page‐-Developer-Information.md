@@ -3,7 +3,7 @@ Created using python3, SageMath, and PyQT5
 This page, labeled at GT_Calc_Window is implemented as a QWidget in the app.py file to connect to the overall GUI interface
 
 ## Layout
-Currently, this page is set up with a manual layout defined with the setGeometry command to move each element to the precise location wanted
+Currently, this page is set up with GVBoxLayout and QHBoxLayout
 
 ## Creating the Graph
 ### Vertices and Edges Textboxes
