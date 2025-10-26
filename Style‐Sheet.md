@@ -5,3 +5,4 @@ The layout is a simple one, and more of a generalized idea than a hard structure
 
 When adding new tabs to this GUI project, refer to the [Adding Tabs](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/GUI-Homepage#adding-new-tabs) section of the GUI Homepage page, try to keep this layout in mind as you design your data entries and button layout.
 ## Color Scheme
+The color scheme we decided on was a classic blue and red for Louisiana Tech, though the colors can be changed easily by editing the stylesheet found in `app.py`. We used the hex-color #0a1929 for a dark-blue background (to be easier on the eyes) and a lighter blue (#1565c0) for the buttons. The red (#b71c1c) was mostly used as a secondary color for detailing and tabs.
