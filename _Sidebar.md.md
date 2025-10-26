@@ -10,3 +10,5 @@
 ### Linear Algebra
 * [Linear Algebra](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Linear-Algebra)
 * [Glossary](Glossary)
+### Layout and Design
+* [Style] (style-sheet)
