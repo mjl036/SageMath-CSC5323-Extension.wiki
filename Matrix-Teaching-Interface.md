@@ -27,18 +27,16 @@ A QTableWidget displays the matrix grid where users can input numeric values.
 • Exit: Closes the application.
 
 # Functionality
-#• Dynamic Matrix Size:
+ • Dynamic Matrix Size:
    Changing row/column spin boxes updates the matrix table size.
-#• Answer Validation:
+ • Answer Validation:
      Determinant and eigenvalues are computed using NumPy.
      Invertibility is checked based on determinant value.
 
-#• Progressive Hints:
+ • Progressive Hints:
    • First incorrect attempt → Basic hint.
    • Second incorrect attempt → Detailed hint.
    • Third incorrect attempt → Video pop-up.
 
-#• Instructional Videos:
+ • Instructional Videos:
   • Each Help button links to a YouTube tutorial for the respective concept.
-
-
