@@ -34,7 +34,7 @@ A QTableWidget displays the matrix grid where users can input numeric values.
      Invertibility is checked based on determinant value.
 
  • Progressive Hints:
-   • First incorrect attempt → Basic hint.
+   • First incorrect attempt → Basic hint. 
    • Second incorrect attempt → Detailed hint.
    • Third incorrect attempt → Video pop-up.
 
