@@ -24,7 +24,6 @@ A QTableWidget displays the matrix grid where users can input numeric values.
 # Bottom Buttons
 • Check Answer: Validates user responses and provides feedback.
 • Clear: Resets all inputs and the matrix table.
-• Exit: Closes the application.
 
 # Functionality
  • Dynamic Matrix Size:
