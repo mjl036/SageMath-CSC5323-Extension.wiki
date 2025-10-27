@@ -27,7 +27,7 @@ A QTableWidget displays the matrix grid where users can input numeric values.
 
 # Functionality
  • Dynamic Matrix Size:
-   Changing row/column spin boxes updates the matrix table size.
+   Changing row/column spin boxes updates the matrix table size. <br>
  • Answer Validation:
      Determinant and eigenvalues are computed using NumPy.
      Invertibility is checked based on determinant value.
