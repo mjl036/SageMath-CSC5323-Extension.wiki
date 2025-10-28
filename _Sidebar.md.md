@@ -7,6 +7,7 @@
 ### Graph Theory
 * [Graph Theory Calculator Developer Page](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Graph-Theory-Calculator-Page%E2%80%90-Developer-Information)
 * [Graph Theory Calculator User Page](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Graph-Theory-Calculator-Page%E2%80%90-User-Information)
+* [Graph Theory Learning Developer Page](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Graph-Theory-Calculator-Page%E2%80%90-User-Information)
 ### Linear Algebra
 * [Linear Algebra](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Linear-Algebra)
 ### Set Theory
