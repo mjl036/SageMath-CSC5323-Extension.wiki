@@ -15,3 +15,11 @@ Then click the button for the desired term to reveal the content for that term.
 Depending on the tab the user is on, the glossary will reveal different content. For example, if the user is on the Graph Theory tab, then the glossary will display only Graph Theory definitions and theorems.
 
 Note: No duplicate windows of the same subject can be created, but multiple windows from different subjects can be created.
+
+# Technical Documentation
+
+The glossary is in its own class (`glossary.py`), but utilizes a class for the content shown in the glossary window.
+
+## CollapsibleBox
+
+This class uses the solution found in [text](https://stackoverflow.com/questions/52615115/how-to-create-collapsible-box-in-pyqt)
