@@ -22,4 +22,9 @@ The glossary is in its own class (`glossary.py`), but utilizes a class for the c
 
 ## CollapsibleBox
 
-This class uses the solution found in [text](https://stackoverflow.com/questions/52615115/how-to-create-collapsible-box-in-pyqt)
+This class uses the solution found in [this stack overflow board](https://stackoverflow.com/questions/52615115/how-to-create-collapsible-box-in-pyqt). The modification made was adapting the solution into a class to be called on later as a widget in a different part of the app.
+
+There are two class functions
+
+`pressButton(self)`: this function checks the state the buttons are in (whether they are toggled on or not), updates the arrow icon to reflect the toggle,
+                     and plays the animation to smoothly resize the box to show or hide content.
