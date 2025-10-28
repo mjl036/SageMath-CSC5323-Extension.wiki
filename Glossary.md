@@ -28,3 +28,17 @@ There are two class functions
 
 `pressButton(self)`: this function checks the state the buttons are in (whether they are toggled on or not), updates the arrow icon to reflect the toggle,
                      and plays the animation to smoothly resize the box to show or hide content.
+
+
+`   @QtCore.pyqtSlot()
+    def pressButton(self):
+        checked = self.toggleButton.isChecked()
+        self.toggleButton.setArrowType(
+            QtCore.Qt.DownArrow if not checked else QtCore.Qt.RightArrow
+        )
+        self.toggleAnimation.setDirection(
+            QtCore.QAbstractAnimation.Forward
+            if not checked
+            else QtCore.QAbstractAnimation.Backward
+        )
+        self.toggleAnimation.start()`
