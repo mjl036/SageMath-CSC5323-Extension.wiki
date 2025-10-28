@@ -10,7 +10,7 @@ To offer the user a variety of incorrect messages that get more detailed the mor
 There are two functions which are frequently called on in other functions to simplify the code:
 ## get_graph()
 To reduce clutter and allow the vertices and edges to be changed frequently, this function is called on at the beginning of each of the calculation functions. Similarly to the Graph Theory Calculator Tab, this will pull the information from the vertice and edge text boxes and define a graph G with those inputs.
-## show_youtube_hint
+## show_youtube_hint()
 As part of the learning aspect of this tab, if a learner fails to answer the degrees and density questions correct three times, a chosen youtube video will open in a separate window detailing the process for these calculations. For planar, eulerian, and hamiltonian it will pop up on the first incorrect attempt due to the boolean nature of these inputs. This is a simple function that defines a new window using QDialog and can access a web link using QWebEngine and QWebEngineView to load QUrl.
 ### QWebEngine
 QWebEngine is not built into PyQt5 automatically and does require ,for Mac OS users, to run 'pip install QWebEngine' in terminal to inherit the functionalities
