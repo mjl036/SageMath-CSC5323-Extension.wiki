@@ -12,3 +12,4 @@
 ### Layout and Design
 * [Style Sheet](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Style%E2%80%90Sheet)
 * [Glossary](Glossary)
+### Set Theory
