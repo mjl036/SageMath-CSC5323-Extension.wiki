@@ -9,7 +9,6 @@
 * [Graph Theory Calculator User Page](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Graph-Theory-Calculator-Page%E2%80%90-User-Information)
 ### Linear Algebra
 * [Linear Algebra](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Linear-Algebra)
-* [Glossary](Glossary)
 ### Layout and Design
 * [Style Sheet](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Style%E2%80%90Sheet)
 * [Glossary](Glossary)
