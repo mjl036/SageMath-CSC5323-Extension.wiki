@@ -44,6 +44,7 @@ The flow that this function has goes like so:
 
 
 The class itself then calls on these two functions as needed. Below will be the rest of the class that lies above the two class functions.
+
 <img width="565" height="792" alt="Screenshot 2025-10-27 203652" src="https://github.com/user-attachments/assets/f92d4d8c-d96e-41df-a1ac-9d6dbb0308b7" />
 
 ## Glossary
