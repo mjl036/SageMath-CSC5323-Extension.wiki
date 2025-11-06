@@ -12,6 +12,7 @@
 * [Linear Algebra](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Linear-Algebra)
 ### Set Theory
 * [Set Theory Calculator](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Set-Theory-Calculator)
+* [Set Theory Learning Page](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Set-Theory-Learning-Page)
 ### Layout and Design
 * [Style Sheet](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Style%E2%80%90Sheet)
 * [Glossary](Glossary)
