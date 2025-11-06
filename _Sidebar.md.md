@@ -1,4 +1,4 @@
-# SageMath-CSC5323-Extension wiki
+# SageMath Tutor wiki
 ## Getting Started
 * [Home](Home)
 * [Using the Repository](https://github.com/mjl036/SageMath-CSC5323-Extension/wiki/Using-the-Repository)
