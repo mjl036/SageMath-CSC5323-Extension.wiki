@@ -8,6 +8,8 @@ This tab also has the capability to quiz with a random question in both edge lis
 When the input is correct, a simple Correct message box appears using QMessageBox
 ## Incorrect
 To offer the user a variety of incorrect messages that get more detailed the more times the incorrect answer is input, a counter is built into both the on_degree_check() and on_density_check() functions. The code uses hasattr to check the input and keep track of the number of incorrect inputs but defining incorrect_attempts and starting at 0. There is then a series of else, if, elif statements to pull a specific message depending on the number of incorrect_attempts and increasing the count if still incorrect. On the third incorrect attempt for degrees and density and the first incorrect attempt for planar, hamiltonian, and eulerian, the show_youtube_hint() function is called to play an informative video. More details on each function are below.
+## Example buttons
+In addition to the help features that come up when a question is answered incorrectly, there are also Example buttons for each function that show a step by step example.
 # Frequently Used Functions
 There are two functions which are frequently called on in other functions to simplify the code:
 ## get_graph()
