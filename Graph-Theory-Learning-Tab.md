@@ -2,6 +2,8 @@
 This tab's frame work is set up very similarly to the graph theory calculator tab (see that wiki page for details)
 # The Inputs
 Rather than buttons that simply display the answer like the Graph Theory Calculator Tab, this tab has inputs for each calculation for the user to input their answer and check it against the correct answer for the graph created by their input vertices and edges. For degrees and density, these are text boxes. For planar, hamiltonian, and eulerian, these are drop down selects with Yes or No created using QComboBox(). Once a variable is initialized using QComboBox, items can be added using variable_name.addItems("item 1","item 2","Item 3") etc. For each calculation, there is a check button that runs the check functions that compare the inputs against the actual sage math calculations
+## Quiz Me Buttons
+This tab also has the capability to quiz with a random question in both edge list form and with a picture of the graph. More details will be on the Graph Theory Learning Quiz wiki page.
 ## Correct
 When the input is correct, a simple Correct message box appears using QMessageBox
 ## Incorrect
