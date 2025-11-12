@@ -4,4 +4,8 @@
 ## Front End Style
 The Set Theory Learning page consists of two simple sections, a question display section, and an answer submission section.
 ### Question Display
-The question display section calls on 
+The question display section calls on a question generator function, which uses a set of template questions and randomly generated sets to make unique questions endlessly. This generator also feeds the tab a key that identifies the type of question and a list of all the sets generated for the question.
+### Answer Submission
+This section includes an entry slot, a submission button, and the glossary button. The submission button calls the answer check functions, taking in the input, splitting individual sets into their own variables, converting them to Sage Set objects and comparing them with recorded answers to the questions.
+## Backend Functions
+The bulk of this tab is unseen in the form of functions and checks. These functions check what question is bound to a specific template and calculate the answer(s) to that question using the list of sets and the Sage Functions relevant to the question. For example, a question asking the user to find the union of two sets will deliver a key telling the tab the question is about unions. The tab will then pull out the sets from the question generator and run the relevant function to find the answer(s) to the question. When a submission is detected, the answer will be parsed and converted to a Set object, then compared to the answer (except in the case of a true or false question, which is handled individually as a string). If the user gets the question incorrect, they will be informed and advised to look into the glossary definition of the relevant function. If they continue getting the question incorrect, the user will be given a video to help understand the concepts presented in the tab.
